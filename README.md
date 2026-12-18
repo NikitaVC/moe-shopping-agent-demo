@@ -1,21 +1,11 @@
-# Moe Shopping Agent
+# Moe by Modern
 
-Moe helps you decide whether a piece is worth buying based on the clothes you already own. Instead of starting with a search box, start with a question: **“Will this actually work with my wardrobe?”**
+Moe builds outfits from your own wardrobe and recommends pieces to buy that go with what you already own.
 
-## Grok Build Vienna · Best Overall AI Agent
+## How it works
 
-This repository contains the documentation and walkthrough for the live demo. The existing Modern product and its backend are not distributed here.
+Moe starts with the clothes you already own. Ask what to wear, and it puts together an outfit from your wardrobe. If you want to shop, it recommends pieces that go with those clothes and shows how to wear them together.
 
-### Demo: buy, wait, or skip
+## About this repository
 
-1. Start with a synthetic wardrobe and one candidate item.
-2. Ask Moe whether the candidate adds something useful. Moe checks whether it overlaps with an item already owned and what outfits it would make possible.
-3. Show a recommendation, the reason, and one outfit using existing pieces where possible.
-
-**Example prompt:** “I already own a navy blazer. Would this nearly identical one give me any outfits I can't make today?”
-
-**What to look for:** Moe should be willing to say **skip** if the new blazer adds no useful option, explain why, and suggest an outfit with the one already owned. This is the intended demo scenario, not a benchmark result.
-
-### What stays private
-
-No Modern source code, production credentials, real wardrobe photos, or customer data are included. The team will demonstrate the experience live.
+This public repository contains documentation for the Grok Build Vienna demo. It does not contain Modern source code, production credentials, real wardrobe photos, or customer data.
