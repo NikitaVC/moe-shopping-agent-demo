@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>How Moe picks a sweater · Modern</title>
+<style>
+:root{--ink:#172e25;--muted:#58695f;--green:#204d38;--line:#dadcd3;--paper:#fbf9f4;--wine:#802e43;--navy:#203954;--soft:#e9ede4;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}main{max-width:1250px;margin:auto;padding:0 44px 24px}button,input,a{font:inherit;cursor:pointer;color:inherit;touch-action:manipulation}button{border:0;background:none;padding:0}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #b4743e;outline-offset:4px}button:hover,a:hover{text-decoration:underline;text-underline-offset:4px}a{text-decoration:none}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.09;letter-spacing:-.043em}header,.row,.summary,.identity,.base,.stage,.toggle,.rangeHead,.sectionHeader,.guidance,footer{display:flex;align-items:center;justify-content:space-between}header{height:64px;border-bottom:1px solid var(--line)}.identity{gap:18px}.word{font:30px/1 var(--serif);letter-spacing:-.065em}.word i{color:#738571;margin-left:4px}.over,small{font-size:11px;font-weight:650;letter-spacing:.13em;text-transform:uppercase;line-height:1.4;color:var(--muted)}.identity small{padding-left:18px;border-left:1px solid var(--line)}header nav{display:flex;align-items:center;gap:24px}header a,#reset,.anchor{font-size:13px;font-weight:560}#reset{display:flex;align-items:center;gap:6px;min-height:40px}#reset svg{width:15px;height:15px}#reset:disabled{opacity:.55;cursor:default;text-decoration:none}.summary{padding:27px 0 25px;align-items:end;gap:20px}.summary h1{font-size:clamp(35px,4.05vw,54px)}.summary p{font-size:14px;color:var(--muted);max-width:310px;line-height:1.42}.board{display:grid;grid-template-columns:1.08fr 1fr;gap:clamp(24px,3.8vw,56px);align-items:start}.base{padding:5px 16px 5px 19px;gap:12px;background:#e9ece3;border-radius:14px;min-height:96px}.base b{display:block;font-weight:540;line-height:1.28;margin-top:5px;max-width:247px;font-size:17px}.base svg{width:165px;flex-shrink:0;height:89px;display:block}.stage{margin:16px 0 10px;gap:10px}.stage span:last-child{font-size:12px;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.photo{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:1/1.015;border-radius:14px;overflow:hidden;background:radial-gradient(ellipse at 38% 25%,#f7f6f1,#eeede7 74%,#eae8e0)}.photo svg{display:block;width:99%;height:100%}.letter,.chosen,.excluded{position:absolute;top:12px;font-size:11px;display:flex;justify-content:center;align-items:center;z-index:2}.letter{left:12px;width:28px;height:28px;border-radius:50%;background:#fffdf9;font-weight:640;font-size:14px}.chosen,.excluded{right:12px;background:var(--green);color:white;min-height:26px;padding:4px 11px;border-radius:30px;font-weight:550;letter-spacing:.009em}.chosen:before{content:'✓';margin-right:5px}.excluded{background:#e8e5de;color:#414c43}.chosen[hidden],.excluded[hidden]{display:none}figure.off .photo svg{opacity:.34;filter:grayscale(.4)}figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:3px;padding-top:9px}figcaption b{font-size:17px;font-weight:550;letter-spacing:-.02em}figcaption strong{font:26px/1.1 var(--serif);letter-spacing:-.035em;color:var(--navy)}#cardB strong{color:var(--wine)}.side{padding-top:2px}.controls{border-bottom:1px solid var(--line);padding-bottom:14px}.toggle{gap:15px;cursor:pointer;font-size:17px;font-weight:560}.toggle input{appearance:none;-webkit-appearance:none;display:block;width:47px;height:27px;border:1px solid #c5c9bf;background:#d3d8cd;border-radius:30px;margin:0;position:relative;transition:background .16s}.toggle input:after{content:'';position:absolute;top:2px;left:2px;width:21px;height:21px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0002;transition:transform .19s}.toggle input:checked{background:var(--green);border-color:var(--green)}.toggle input:checked:after{transform:translateX(20px)}.hint{color:var(--muted);font-size:13px;line-height:1.42;margin-top:4px}.rangeHead{margin-top:19px;gap:10px}.rangeHead label{font-size:16px;font-weight:540;letter-spacing:-.014em}.rangeHead output{font:23px/1.2 var(--serif);min-width:50px;text-align:right;color:var(--green)}.track{margin:2px 9px 0;position:relative}.track input{appearance:none;-webkit-appearance:none;display:block;margin:0 -9px;height:27px;width:calc(100% + 18px);background:none;--fill:0%;touch-action:pan-y}.track input::-webkit-slider-runnable-track{height:5px;border-radius:10px;background:linear-gradient(to right,#29543e var(--fill),#dbdfd5 var(--fill))}.track input::-moz-range-track{height:5px;border-radius:10px;background:linear-gradient(to right,#29543e var(--fill),#dbdfd5 var(--fill))}.track input::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;background:var(--green);border:2px solid #fff;width:20px;height:20px;border-radius:50%;margin-top:-7.5px;box-shadow:0 0 0 1px #234d3640}.track input::-moz-range-thumb{background:var(--green);border:2px solid #fff;width:17px;height:17px;border-radius:50%}.ticks{position:relative;height:21px;display:flex;justify-content:space-between;margin:0 -7px}.ticks button{padding:1px 6px;font-size:12px;font-weight:500;color:var(--muted)}.ticks button:nth-child(2){position:absolute;left:50%;transform:translateX(-50%)}.ticks button[aria-pressed=true]{color:var(--green);font-weight:700}.ranking{padding:17px 0 0}.ranking h2{font-size:clamp(25px,2.7vw,34px);line-height:1.18}.ranking p{font-size:14px;line-height:1.45;color:#43594c;margin-top:6px}.leaders{margin-top:15px;display:grid;gap:13px}.rank{display:grid;align-items:center;grid-template-columns:minmax(135px,1.3fr) 2fr 28px;gap:10px;font-size:14px}.rank b{font-weight:540}.rank .name span{font-size:12px;color:var(--muted);display:inline-block;width:25px}.rank .name{display:flex;align-items:center}.rank strong{font-size:18px;text-align:right;font-weight:590}.bar{height:9px;border-radius:5px;background:#e9e9e1;position:relative}.bar i{display:block;height:100%;border-radius:5px;background:var(--bar);transition:width .18s}.rank.filtered{opacity:.65}.rank.filtered .bar{background:none;font-size:12px;line-height:1;text-align:right;height:auto}.tip{display:flex;gap:9px;align-items:flex-start;border-radius:10px;background:var(--soft);padding:11px 14px;margin-top:18px;font-size:13px;color:#234833;line-height:1.4}.tip span{font-size:16px;line-height:1.15}.tip button{font-weight:650;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}section#math{margin-top:28px;padding-top:25px;border-top:1px solid var(--line)}.sectionHeader{align-items:baseline;gap:10px;margin-bottom:17px}.sectionHeader h2,.check h2{font-size:32px}.equation{font:22px/1.3 var(--serif);letter-spacing:.015em}.mathGrid{display:grid;grid-template-columns:1.4fr 1fr;gap:26px;align-items:stretch}.ledger{display:grid;grid-template-columns:1.4fr 1fr 1fr}.ledger>*{padding:10px 6px;text-align:right;border-top:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}.ledger>*:nth-child(3n+1){text-align:left;padding-left:0}.ledger>*:nth-child(-n+3){border-top:none;padding-top:0;font-size:13px;font-weight:620}.ledger>*:nth-child(3n+2){color:var(--navy)}.ledger>*:nth-child(3n){color:var(--wine)}.ledger .n{font-weight:590;font-size:16px}.ledger .formula{font-size:12px;font-weight:400;color:var(--muted);margin-top:2px}.ledger .result{font-weight:630;font-size:18px}.ledger .dim{opacity:.62}.aside{background:#f0eee7;border-radius:14px;padding:21px 23px}.aside h3{font-size:25px;line-height:1.16}.aside p{font-size:14px;margin-top:11px}.aside p:last-child{color:#4a5f52}.aside .value{font:17px/1.5 var(--serif)}.check{padding:26px 0;margin-top:23px;border-top:1px solid var(--line)}.guidance{align-items:flex-start;gap:15px;margin-top:18px}.guidance>div{flex:1;padding-left:15px;border-left:1px solid var(--line);min-height:86px}.guidance>div:first-child{padding-left:0;border-left:none}.guidance p{font-size:13px;color:var(--muted);margin-top:6px}.guidance b{font-weight:600}.check>p{font-size:14px;margin-top:15px;color:var(--muted)}footer{border-top:1px solid var(--line);padding-top:15px;font-size:12px;color:var(--muted);gap:20px}footer a{white-space:nowrap}
+@media(min-width:1050px) and (max-height:820px){header{height:54px}.summary{padding:19px 0}.summary h1{font-size:44px}.base{min-height:80px}.base svg{height:74px}.stage{margin:12px 0 7px}.photo{aspect-ratio:1.05}.rangeHead{margin-top:12px}.ranking{padding-top:12px}section#math{margin-top:20px;padding-top:19px}}
+@media(max-width:1000px){main{padding:0 25px 20px}.board{gap:27px}.base svg{width:124px}.base{padding:0 12px}.base b{font-size:15px}.stage span:last-child{font-size:11px}.chosen,.excluded{font-size:10px;padding:4px 7px}.summary p{max-width:235px;font-size:13px}.rank{grid-template-columns:134px 1fr 25px;gap:5px}.mathGrid{grid-template-columns:1.28fr 1fr;gap:18px}.ledger{font-size:13px}.ledger .formula{font-size:11px}.photo{aspect-ratio:1/1.22}.aside{padding:17px}.guidance>div{padding-left:9px}.guidance{gap:10px}}
+@media(max-width:760px){main{max-width:580px;padding:0 17px 22px}.word{font-size:25px}.identity small,header nav a,.stage span:last-child{display:none}header{height:52px}.summary{display:block;padding:18px 0 14px}.summary h1{font-size:clamp(29px,7vw,39px)}.summary p{max-width:none;font-size:12px;line-height:1.4;margin-top:7px}.board,.mathGrid{grid-template-columns:minmax(0,1fr);gap:19px}.base{min-height:77px;gap:6px;padding:3px 12px}.base b{font-size:14px;line-height:1.2;max-width:190px}.base svg{height:69px;width:119px}.stage{margin:11px 0 7px}.cards{gap:9px}.over,small{font-size:10px}.photo{aspect-ratio:1.03;border-radius:11px}.letter{width:22px;height:22px;left:7px;top:7px;font-size:12px}.chosen,.excluded{top:7px;right:7px;min-height:21px;font-size:10px;padding:3px 7px}.photo svg{margin-top:8px}figcaption b{font-size:15px}figcaption strong{font-size:21px}figcaption{padding-top:6px}.toggle,.rangeHead label{font-size:15px}.rangeHead{margin-top:11px}.controls{padding-bottom:9px}.hint{font-size:12px;margin-top:3px}.ranking{padding-top:13px}.ranking h2{font-size:27px}.ranking p{font-size:13px}.leaders{gap:9px;margin-top:10px}.tip{margin-top:14px}section#math{margin-top:21px;padding-top:18px}.sectionHeader{display:block;margin-bottom:13px}.sectionHeader h2,.check h2{font-size:28px}.equation{font-size:19px;margin-top:6px;display:block}.ledger{grid-template-columns:1.25fr 1fr 1fr}.ledger>*{padding:8px 3px}.ledger>*:nth-child(-n+3){font-size:12px}.ledger .result{font-size:16px}.aside{padding:17px}.aside h3{font-size:23px}.guidance{display:grid;grid-template-columns:1fr 1fr;gap:19px}.guidance>div{padding:0;border:0;min-height:auto}.check h2{font-size:27px}.check{padding:19px 0}.check>p{font-size:13px}footer{display:block}footer a{display:block;margin-top:9px}}
+@media(max-width:355px){main{padding:0 12px 17px}figcaption b{font-size:13px}.rangeHead label{font-size:14px}.summary h1{font-size:26px}.rank{grid-template-columns:128px 1fr 24px;gap:4px}.ledger .formula{font-size:10px}.base svg{width:100px}.base b{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.raw{margin-top:16px;border-top:1px solid var(--line);font-size:14px}.raw summary{font-weight:550;cursor:pointer;list-style:none;padding-top:16px}.raw summary::-webkit-details-marker{display:none}.raw summary:after{content:'+';float:right;font-size:19px;line-height:1}.raw[open] summary:after{content:'−'}.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:18px}.steps p{margin-top:6px;color:#425449}.steps p:nth-of-type(2){font:18px/1.5 var(--serif);color:var(--ink)}@media(max-width:600px){.steps{grid-template-columns:1fr}.ranking h2{font-size:clamp(22px,6.1vw,27px)}}
+</style>
+</head>
+<body><main id="start">
+<header><div class="identity"><span class="word">Modern <i>Moe</i></span><small>Interactive demo</small></div>
+<nav><a href="#math">Scoring ↓</a><a href="#check">How to test ↓</a><button type="button" id="reset" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 1 1 1.8 7M4 4v6h6"/></svg>Reset</button></nav></header>
+<div class="summary"><h1>How Moe picks a sweater</h1><p>Try a colour filter or adjust personal taste. All scores and weights are illustrative.</p></div>
+<div class="board">
+<div class="gallery">
+<div class="base"><div><small>In your wardrobe</small><b>Charcoal trousers and&nbsp;black&nbsp;loafers</b></div>
+<svg viewBox="0 0 196 102" role="img" aria-label="Charcoal trousers and black leather loafers">
+<defs>
+<linearGradient id="slack"><stop stop-color="#292a2c"/><stop offset=".39" stop-color="#515155"/><stop offset=".5" stop-color="#38383b"/><stop offset=".62" stop-color="#48484b"/><stop offset=".98" stop-color="#252628"/></linearGradient>
+<linearGradient id="leather" x1="0" x2="1" y1=".1" y2=".9"><stop stop-color="#111"/><stop offset=".22" stop-color="#4a4741"/><stop offset=".36" stop-color="#24211f"/><stop offset=".7" stop-color="#121313"/><stop offset=".85" stop-color="#302f2a"/><stop offset="1" stop-color="#0b0c0b"/></linearGradient>
+<g id="loafer"><path d="M5 10Q7 0 16 0q11 0 12 11l2 19q8 17 2 32Q28 69 17 69 5 69 1 61q-3-7 1-27z" fill="#141514" stroke="#111"/><path d="M5 10Q7 1 16 1q10 0 11 11l3 21q6 17 1 26Q25 66 16 66 4 66 2 58q-3-7 0-22z" fill="url(#leather)"/>
+<path d="M7 11Q9 4 16 4q8 0 9 10l1 14-21 1z" fill="#44352c" stroke="#100f0e" stroke-width=".8"/><path d="M8 12q2-7 9-6 7 0 7 9l-2 12H8z" fill="#1e1e1a"/><path d="M4 34Q7 22 17 22q10 0 12 11l.5 22q-9 10-24 0z" fill="url(#leather)" stroke="#6b635b" stroke-width=".7"/><path d="M3 32q12-6 26 0l1 8Q16 36 2 41z" fill="#242421" stroke="#111" stroke-width="1.3"/><path d="M5 33q11-4 23 0" fill="none" stroke="#766e65" stroke-width=".7"/><path d="M11 35l4-1h5l2 1-3 1h-5z" fill="#090a09"/><path d="M5 45q0 12 11 13" fill="none" stroke="#d2cabc" stroke-width="1" opacity=".22"/></g>
+</defs>
+<g transform="translate(22,4) rotate(4 27 45)"><path d="M8 3H47L53 92H29L26 33 23 92H0z" fill="#4a4b4d"/><path d="M8 3H26L23 92H0L4 29z" fill="url(#slack)"/><path d="M26 3H47L51 25 53 92H29z" fill="url(#slack)"/><path d="M8 3H47L48 9H7z" fill="#39393b" stroke="#242427" stroke-width=".6"/><path d="M7 21l8-12m33 12L40 9M24 7v17q6-1 5-9" fill="none" stroke="#212223" stroke-width="1.1"/><path d="M14 4v6M41 4v6M2 89h20m8 0h22" stroke="#777" stroke-width=".7"/><circle cx="26" cy="6" r="1.3" fill="#949287"/></g>
+<g transform="translate(102,16) rotate(16 18 32)"><use href="#loafer"/></g><g transform="translate(147,19) rotate(8 18 32)"><use href="#loafer"/></g>
+</svg></div>
+<div class="stage"><div class="over">From the catalogue</div><span>Catalogue order stays the same</span></div>
+<div class="cards">
+<figure id="cardA"><div class="photo"><span class="letter">A</span><span class="chosen" hidden>Moe’s pick</span></div><figcaption><b>Navy</b><strong>64</strong></figcaption></figure>
+<figure id="cardB"><div class="photo"><span class="letter">B</span><span class="chosen">Moe’s pick</span><span class="excluded" hidden>Filtered out</span></div><figcaption><b>Burgundy</b><strong>70</strong></figcaption></figure>
+</div></div>
+<div class="side">
+<div class="controls">
+<label class="toggle" for="only"><span>Blue only</span><input id="only" type="checkbox" role="switch" aria-describedby="filterInfo"></label>
+<p class="hint" id="filterInfo">Both colours are eligible.</p>
+<div class="rangeHead"><label for="taste">Preference for navy</label><output id="points" for="taste">+0</output></div>
+<div class="track"><input type="range" min="0" max="12" value="0" step="1" id="taste" aria-label="Personal preference bonus for the navy sweater"><div class="ticks" aria-label="Example bonuses"><button data-set="0">0</button><button data-set="6">+6</button><button data-set="12">+12</button></div></div>
+</div>
+<div class="ranking"><div role="status" aria-live="polite" aria-atomic="true"><h2 id="decision"></h2><p id="reason"></p></div>
+<div class="leaders" id="leaders"></div>
+<div class="tip"><span aria-hidden="true">↗</span><div id="tip"></div></div>
+</div></div>
+</div>
+<section id="math"><div class="sectionHeader"><h2>How the scores add up</h2><div class="equation"><i>S</i> = <i>T</i> + <i>O</i> + <i>P</i> + Δ</div></div>
+<div class="mathGrid">
+<div class="ledger" id="ledger" role="group" aria-label="Score breakdown by sweater"></div>
+<aside class="aside"><h3>Why 8 and 12 points?</h3>
+<p>Each sweater gets up to 30 points for how well it works with the trousers and another 30 for the loafers. Divide the total by 60 and multiply by 15.</p>
+<p><b>Navy</b><br><span class="value">15 × (18 + 14) ÷ 60 = 8</span></p>
+<p><b>Burgundy</b><br><span class="value">15 × (27 + 21) ÷ 60 = 12</span></p>
+<p>Burgundy pairs better with both items, giving it a four-point advantage here.</p></aside>
+</div><details class="raw"><summary>See the inputs for taste and outfit scores</summary>
+<div class="steps"><div><b>T · Taste</b><p>Both sweaters suit the preferred style. Navy gets a slightly higher colour score. Take the average of style and colour.</p>
+<p>A · (0.95 + 0.90) ÷ 2 = 0.925<br>B · (0.95 + 0.70) ÷ 2 = 0.825</p>
+<p>Multiply by 40 to get 37 and 33 points before the preference bonus.</p></div>
+<div><b>O · Outfit</b><p>Both sweaters suit the occasion. In this example, burgundy scores higher for the overall palette. Take the average of palette and occasion.</p>
+<p>A · (0.52 + 1) ÷ 2 = 0.76<br>B · (1 + 1) ÷ 2 = 1</p>
+<p>Multiply by 25 to get 19 and 25 points.</p></div></div></details>
+</section>
+<section class="check" id="check"><h2>How to test Moe’s pick</h2><p>Record the prediction first and keep it hidden. Show both sweaters with the same trousers and loafers. Ask which outfit the person would wear.</p>
+<div class="guidance"><div><b>1 · A only</b><p>A match if Moe picked navy.</p></div><div><b>2 · B only</b><p>A match if Moe picked burgundy.</p></div><div><b>3 · Both</b><p>Either sweater works. There is no clear winner.</p></div><div><b>4 · Neither</b><p>Both options miss. Try a different pair of sweaters.</p></div></div>
+<p>Preference accuracy is the share of “A only” and “B only” answers that Moe predicts correctly. To measure how often the top pick is acceptable, add “Both” to the correct predictions and divide by all responses.</p></section>
+<footer><span>Illustrative model · Moe’s suggestion leaves the catalogue order unchanged.</span><a href="#start">Back to top ↑</a></footer>
+</main>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+function pull(id,base,dark,light,cable){
+ const u=n=>'url(#'+id+n+')';
+ const shape='M122 47 Q109 50 85 60 Q73 66 66 78 L41 143 Q34 165 31 182 L18 242 L54 256 Q63 245 70 220 L91 165 L87 218 Q84 236 89 255 Q159 266 231 255 Q236 236 233 218 L229 165 L250 220 Q257 245 266 256 L302 242 L289 182 Q286 165 279 143 L254 78 Q247 66 235 60 Q211 50 198 47 Q161 57 122 47 Z';
+ const sleeve='M86 61 Q72 86 83 126 Q92 146 91 166 C86 176 78 193 68 220 Q58 250 53 255 L20 242 L31 182 Q36 156 42 143 L66 78 Q72 65 86 61 Z';
+ const arm='<path d="'+sleeve+'" fill="'+u('arm')+'"/><path d="'+sleeve+'" fill="'+u('knit')+'" opacity=".65"/><path d="M88 61 Q69 97 91 153 Q89 158 89 163" fill="none" stroke="'+dark+'" opacity=".64" stroke-width="2"/><path d="M18 238 L54 251 L50 267 Q36 268 13 254Z" fill="'+dark+'"/><path d="M18 238 L54 251 L50 267 Q36 268 13 254Z" fill="'+u('cuff')+'"/><path d="M42 166q14 6 30 3M43 171q8 1 17 10M32 211l21 8M35 221l18 11" fill="none" stroke="'+dark+'" opacity=".3" stroke-width="3"/>';
+ const svg='<svg aria-hidden="true" viewBox="0 0 320 294" preserveAspectRatio="xMidYMid meet"><defs>'+
+ '<linearGradient id="'+id+'body"><stop stop-color="'+dark+'"/><stop offset=".18" stop-color="'+base+'"/><stop offset=".37" stop-color="'+light+'"/><stop offset=".58" stop-color="'+base+'"/><stop offset=".74" stop-color="'+light+'"/><stop offset=".94" stop-color="'+dark+'"/></linearGradient>'+
+ '<linearGradient id="'+id+'arm" x1="0" x2="1" y1=".4" y2=".6"><stop stop-color="'+base+'"/><stop offset=".36" stop-color="'+light+'"/><stop offset=".69" stop-color="'+base+'"/><stop offset="1" stop-color="'+dark+'"/></linearGradient>'+
+ '<linearGradient id="'+id+'crease" x1="0" x2="0" y1="0" y2="1"><stop stop-color="'+dark+'" stop-opacity=".55"/><stop offset=".34" stop-color="'+dark+'" stop-opacity="0"/><stop offset=".9" stop-color="'+dark+'" stop-opacity="0"/><stop offset="1" stop-color="'+dark+'" stop-opacity=".42"/></linearGradient>'+
+ '<pattern id="'+id+'knit" width="3.3" height="3.5" patternUnits="userSpaceOnUse"><path d="M0 0 1.65 3.5 3.3 0" fill="none" stroke="#fff" stroke-width=".58" opacity=".19"/><path d="M1.65 0v3.5" stroke="#080509" opacity=".3" stroke-width=".66"/></pattern>'+
+ '<pattern id="'+id+'cuff" width="3" height="6" patternUnits="userSpaceOnUse"><path d="M.8 0V6" stroke="'+light+'" stroke-width="1.7" opacity=".67"/><path d="M2.4 0V6" stroke="#080509" stroke-width=".67" opacity=".4"/></pattern>'+
+ '<pattern id="'+id+'cable" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M11 0 Q3 6 11 12.5 T11 25M15 0 Q23 6 15 12.5 T15 25" stroke="'+dark+'" stroke-width="3.8" fill="none" opacity=".55"/><path d="M11 0 Q3 6 11 12.5 T11 25M15 0 Q23 6 15 12.5 T15 25" transform="translate(-1.3,0)" stroke="'+light+'" stroke-width="2.6" fill="none" opacity=".9"/><path d="M0 0V25M3 0V25" stroke="'+light+'" stroke-width="1.4" opacity=".7"/></pattern>'+
+ '<filter id="'+id+'shadow" width="1.4" height="1.4" x="-.2" y="-.2"><feGaussianBlur stdDeviation="3.6"/></filter></defs>'+
+ '<g transform="translate(6 6) scale(.96)"><path d="'+shape+'" fill="#241b15" opacity=".27" transform="translate(1 5)" filter="'+u('shadow')+'"/><path d="'+shape+'" fill="'+u('body')+'"/><path d="'+shape+'" fill="'+u('crease')+'"/><path d="'+shape+'" fill="'+u('knit')+'"/>'+
+ (cable?'<path d="M100 58L126 47H194L220 58L224 248H96Z" fill="'+u('cable')+'" opacity=".72"/>':'')+
+ arm+'<g transform="translate(320 0) scale(-1 1)">'+arm+'</g><path d="M93 204Q100 222 103 243M217 186Q212 203 216 242M98 150Q107 177 101 184" stroke="'+dark+'" stroke-width="4" fill="none" opacity=".25"/>'+
+ '<path d="M90 237Q161 243 230 237L229 258Q163 265 91 258Z" fill="'+dark+'" opacity=".54"/><path d="M90 237Q161 243 230 237L229 258Q163 265 91 258Z" fill="'+u('cuff')+'"/>'+
+ '<path d="M121 48 Q161 40 199 48Q194 74 160 75Q126 74 121 48Z" fill="'+dark+'"/><path d="M125 49Q163 44 195 49" stroke="'+light+'" stroke-width="6" opacity=".63" fill="none"/>'+
+ '<path d="M122 46 C130 84 190 84 198 46" stroke="'+dark+'" stroke-width="13" fill="none"/><path d="M122 46 C130 84 190 84 198 46" stroke="'+base+'" stroke-width="11" fill="none"/><path d="M122 46 C130 84 190 84 198 46" stroke="'+light+'" opacity=".85" stroke-width="10" stroke-dasharray="1.3 1.9" fill="none"/><path d="M152 50h16v7h-16z" fill="#dfd5ba" opacity=".8"/><path d="M155 53h10" stroke="'+dark+'" stroke-width=".6"/></g></svg>';
+ byId('card'+id).querySelector('.photo').insertAdjacentHTML('beforeend',svg);
+}
+pull('A','#233856','#0d172b','#354e6e',false);
+pull('B','#7c2538','#430f21','#9a4252',true);
+const examples=[
+ {id:'A',letter:'A',name:'Navy',color:'var(--navy)',style:.95,preference:.90,palette:.52,occasion:1,pants:18,loafers:14},
+ {id:'B',letter:'B',name:'Burgundy',color:'var(--wine)',style:.95,preference:.70,palette:1,occasion:1,pants:27,loafers:21}
+];
+function score(g,delta,only){
+ const eligible=!only||g.id==='A';
+ const t=(g.style+g.preference)/2, o=(g.palette+g.occasion)/2, p=(g.pants+g.loafers)/60;
+ const T=40*t, O=25*o, P=15*p, add=g.id==='A'?delta:0;
+ return {...g,eligible,t,o,p,T,O,P,add,S:Math.round(T+O+P+add)};
+}
+const fmt=(n,d=2)=>n.toFixed(d);
+const plural=n=>n===1?'point':'points';
+const taste=byId('taste'), only=byId('only');
+function render(){
+ const delta=Number(taste.value),filter=only.checked;
+ const [a,b]=examples.map(g=>score(g,delta,filter));
+ const ranked=[a,b].filter(g=>g.eligible).sort((x,y)=>y.S-x.S);
+ const first=ranked[0],diff=Math.abs(a.S-b.S);
+ byId('points').textContent='+'+delta;
+ taste.style.setProperty('--fill',delta/12*100+'%');
+ taste.setAttribute('aria-valuetext','Plus '+delta+' '+plural(delta));
+ byId('reset').disabled=!delta&&!filter;
+ byId('filterInfo').textContent=filter?'Burgundy is filtered out before scoring.':'Both colours are eligible.';
+ document.querySelectorAll('.ticks button').forEach(el=>el.setAttribute('aria-pressed',String(Number(el.dataset.set)===delta)));
+ for(const c of [a,b]){
+  const el=byId('card'+c.id);
+  el.querySelector('.chosen').hidden=c.id!==first.id;
+  el.querySelector('strong').textContent=c.eligible?c.S:'—';
+  el.classList.toggle('off',!c.eligible);
+ }
+ byId('cardB').querySelector('.excluded').hidden=!filter;
+ byId('decision').textContent=filter?'Only navy qualifies':diff?first.name+' leads by '+diff+' '+plural(diff):'A tie at 70 points';
+ byId('reason').textContent=filter?'Blue is a requirement. A high score cannot bring burgundy back into the shortlist.':
+ delta===6?'A tie preserves the original order, so the navy sweater comes first.':
+ delta>6?'The preference bonus for navy now outweighs the stronger outfit and pairing scores for burgundy.':
+ 'Navy is closer to your taste. Burgundy scores higher for the overall palette and pairs better with the trousers and loafers.';
+ byId('leaders').innerHTML=[...ranked,...(filter?[b]:[])].map((c,i)=>'<div class="rank'+(!c.eligible?' filtered':'')+'" style="--bar:'+c.color+'"><div class="name"><span>'+(c.eligible?'0'+(i+1):'×')+'</span><b>'+c.name+'</b></div><div class="bar">'+(c.eligible?'<i style="width:'+(c.S/92*100)+'%"></i>':'Filtered out')+'</div><strong>'+(c.eligible?c.S:'—')+'</strong></div>').join('');
+ byId('tip').innerHTML=filter?'Turn off the colour filter to compare both sweaters again.':
+ delta<6?'Try <button type="button" data-set="6">+6</button> for a tie or <button type="button" data-set="7">+7</button> to put navy in the lead.':
+ delta===6?'Add one more point. At <button type="button" data-set="7">+7</button> navy wins outright.':
+ 'Set the bonus to <button type="button" data-set="0">zero</button> to see the original pick.';
+ const cells=(label,note,value,operation,cls='')=>'<div class="'+cls+'">'+label+'<span class="formula">'+note+'</span></div>'+[a,b].map(c=>'<div class="'+(c.eligible?'':'dim ')+cls+'"><span class="n">'+(c.eligible?value(c):'—')+'</span><span class="formula">'+(c.eligible?operation(c):'')+'</span></div>').join('');
+ byId('ledger').innerHTML='<div>Score component</div><div>A · Navy</div><div>B · Burgundy</div>'+
+ cells('T · Taste','40 × (style + colour) ÷ 2',c=>c.T,c=>'40 × '+fmt(c.t,3))+
+ cells('O · Outfit','25 × (palette + occasion) ÷ 2',c=>c.O,c=>'25 × '+fmt(c.o))+
+ cells('P · Pairings','15 × (trousers + shoes) ÷ 60',c=>c.P,c=>'15 × '+(c.pants+c.loafers)+'/60')+
+ cells('Δ · Bonus','Personal preference',c=>'+'+c.add,c=>c.id==='A'?'Slider':'No bonus')+
+ cells('S · Total','Points',c=>c.S,c=>[c.T,c.O,c.P,c.add].join(' + '),'result');
+}
+taste.addEventListener('input',render);only.addEventListener('change',render);
+document.addEventListener('click',event=>{const pick=event.target.closest('button[data-set]');if(pick){taste.value=pick.dataset.set;render()}});
+byId('reset').addEventListener('click',()=>{taste.value=0;only.checked=false;render()});
+render();
+</script></body></html>

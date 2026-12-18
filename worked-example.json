@@ -1,0 +1,36 @@
+{
+  "title": "Moe • Which sweater goes with my trousers and loafers?",
+  "scope": "Synthetic teaching example for a wardrobe hint. No customer data or production coefficients.",
+  "request": {"category": "sweater", "currency": "EUR", "max_price": 120, "requires_stock": true, "query_vector": [1, 0]},
+  "fixed_wardrobe": ["charcoal trousers", "black loafers"],
+  "scoring": {
+    "similarity": "cosine(query_vector, vector), used for retrieval only",
+    "A_demo": "(style + colour) / 2",
+    "T": "40 * A_demo",
+    "O": "25 * (harmony + occasion) / 2",
+    "P": "15 * (trousers + loafers) / 60",
+    "total": "T + O + P + extra_navy_points_if_navy",
+    "shared_term": "The same two owned pieces are held fixed, so their shared preference contribution cancels.",
+    "tie_break": "earliest eligible card, no strict preference"
+  },
+  "products": [
+    {
+      "id": "A", "category": "sweater", "colour_name": "navy", "price": 95, "in_stock": true, "vector": [24, 7],
+      "inputs": {"style": 0.95, "colour": 0.90, "harmony": 0.52, "occasion": 1, "trousers": 18, "loafers": 14},
+      "expected": {"eligible": true, "similarity": 0.96, "A_demo": 0.925, "T": 37, "O": 19, "P": 8, "total": 64}
+    },
+    {
+      "id": "B", "category": "sweater", "colour_name": "burgundy", "price": 89, "in_stock": true, "vector": [4, 3],
+      "inputs": {"style": 0.95, "colour": 0.70, "harmony": 1, "occasion": 1, "trousers": 27, "loafers": 21},
+      "expected": {"eligible": true, "similarity": 0.80, "A_demo": 0.825, "T": 33, "O": 25, "P": 12, "total": 70}
+    },
+    {"id": "C", "category": "sweater", "colour_name": "grey", "price": 140, "in_stock": true, "vector": [1, 0], "expected": {"eligible": false, "similarity": 1, "reason": "over_budget"}},
+    {"id": "D", "category": "sweater", "colour_name": "black", "price": 99, "in_stock": false, "vector": [1, 0], "expected": {"eligible": false, "similarity": 1, "reason": "sold_out"}}
+  ],
+  "test_cases": [
+    {"blue_only": false, "extra_navy_points": 0, "eligible_scores": {"A": 64, "B": 70}, "tie": false, "highlight": "B"},
+    {"blue_only": false, "extra_navy_points": 6, "eligible_scores": {"A": 70, "B": 70}, "tie": true, "highlight": "A"},
+    {"blue_only": false, "extra_navy_points": 7, "eligible_scores": {"A": 71, "B": 70}, "tie": false, "highlight": "A"},
+    {"blue_only": true, "extra_navy_points": 0, "eligible_scores": {"A": 64}, "tie": false, "highlight": "A"}
+  ]
+}
